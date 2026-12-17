@@ -2,6 +2,34 @@
 A portfolio-ready, interactive Security Operations Center dashboard built with
 Python, Streamlit, Pandas, and Plotly. It analyzes authentication logs, highlights
 potential incidents, and provides an investigation timeline and exportable report.
+## 🚀 Live Dashboard
+
+[![Launch Dashboard](https://img.shields.io/badge/Launch_Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)](https://soc-log-analysis-rfj99fthbclxnbvfib5cv5.streamlit.app/)
+
+Explore the interactive SOC dashboard with 1,000 synthetic
+security events, automated threat detection, alert
+classification and incident investigation.
+
+## 🛡️ Security Analysis Results
+
+| Security Metric | Result |
+|---|---|
+| Total Events Analysed | 1,000 |
+| Detection Alerts | 152 |
+| Critical/High Alerts | 5 |
+| Failed Login Attempts | 147 |
+| Flagged Source IPs | 3 |
+| Automated Tests Passed | 7/7 |
+
+*Results are based on the synthetic demonstration dataset
+and default detection settings.*
+
+## 💻 Technologies Used
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 ## Features
 

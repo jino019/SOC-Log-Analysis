@@ -9,6 +9,8 @@ potential incidents, and provides an investigation timeline and exportable repor
 Explore the interactive SOC dashboard with 1,000 synthetic
 security events, automated threat detection, alert
 classification and incident investigation.
+## 📸 Dashboard Preview
+<img width="827" height="645" alt="dashboard" src="https://github.com/user-attachments/assets/f6ad7eb8-fd77-44ea-afba-634ae2e72722" />
 
 ## 🛡️ Security Analysis Results
 
